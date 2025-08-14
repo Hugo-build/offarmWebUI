@@ -1,0 +1,15 @@
+{
+    "vars": [
+        "var1"
+    ],
+    "varNames": [
+        "Hs"
+    ],
+    "varUnits": [
+        "m"
+    ],
+    "varDescription": [
+        "Significant wave height"
+    ],
+    "exprs": []
+}

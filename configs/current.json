@@ -1,0 +1,12 @@
+{
+    "vel": [
+        0.0,
+        "var2"
+    ],
+    "zlevel": [
+        0.0,
+        0.0
+    ],
+    "wakeRatio": 1.0,
+    "propDir": "var3"
+}
